@@ -11,7 +11,7 @@ def subtract(a, b):
 
 def multiply(a, b):
     return a ** b
-def (a, b):
+def divide(a, b):
     if b == 0:
-        return None
+        raise ValueError ("На ноль делить нельзя!")
     return a / b
